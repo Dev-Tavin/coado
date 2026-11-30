@@ -109,9 +109,9 @@ CT-015 em diante:
 **DEFEITO: [BUG-001] Estrelas da avaliação pequenas demais para tocar** · Severidade: **Baixa**
 - **Encontrado em:** print do teste E2E do fluxo de avaliação (Playwright), em 1440 px e 360 px.
 - **Passos para reproduzir:** 1. Entrar como cliente com um pedido entregue; 2. Abrir Pedidos; 3. Olhar o formulário "Avalie este pedido".
-- **Comportamento obtido:** as 5 estrelas apareciam com cerca de 14 px, porque a regra CSS
+- **Comportamento obtido:** as 5 estrelas apareciam com cerca de 20 px de altura, porque a regra CSS
   `.avaliar label` (0,9rem) sobrescrevia o tamanho definido para as estrelas.
-- **Comportamento esperado:** alvo de toque confortável no celular (cerca de 44 px).
+- **Comportamento esperado:** alvo de toque confortável no celular; após a correção, cerca de 40 px.
 - **Status da correção:** [x] Resolvido no commit #6158381 (v0.5). Seletor mais específico em
   `web/src/estilo.css`, com 2rem e padding.
 - **Evidência:** print antes da correção (tirar de novo revertendo a regra, se quiserem) e
